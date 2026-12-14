@@ -1,0 +1,6 @@
+{
+  "name": "TruthLens AI",
+  "description": "AI-powered fact-checking and misinformation analysis platform evaluating news headlines, articles, URLs, and social claims with live search grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
